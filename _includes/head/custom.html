@@ -1,0 +1,49 @@
+{% include base_path %}
+
+<!-- start custom head snippets -->
+
+<!-- Academicons -->
+<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+
+<!-- Favicons -->
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
+<link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png" sizes="32x32"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
+<link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
+<link rel="icon" href="/images/favicon.ico"/>
+<meta name="theme-color" content="#ffffff"/>
+
+<!-- Language toggle styles
+     Strategy: CSS attribute selectors on <html data-lang="…"> drive
+     all show/hide. JS only sets that attribute + updates button labels.
+     "display: revert" restores each element's browser-default display
+     type (block for div, inline for span, table for table …). -->
+<style>
+  /* ── default: English visible, Chinese hidden ── */
+  .lang-zh            { display: none; }
+
+  /* ── when Chinese is active ── */
+  html[data-lang="zh"] .lang-zh  { display: revert; }
+  html[data-lang="zh"] .lang-en  { display: none;   }
+
+  /* ── toggle button ── */
+  .lang-toggle-btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0 6px;
+    padding: 6px 0;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: #fff;
+    background: #52678a;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+    transition: background 0.2s;
+  }
+  .lang-toggle-btn:hover { background: #3d5070; }
+</style>
+
+<!-- end custom head snippets -->
