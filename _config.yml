@@ -5,9 +5,9 @@ title                    : "Yuzhe Zhang (张禹喆)"
 title_separator          : "-"
 name                     : &name "Yuzhe Zhang"
 description              : &description "Yuzhe Zhang's academic homepage"
-url                      : https://zhangyuzhe.github.io
+url                      : https://BarryJJ666.github.io
 baseurl                  : ""
-repository               : "zhangyuzhe/zhangyuzhe.github.io"
+repository               : "BarryJJ666/BarryJJ666.github.io"
 
 # Site Author
 author:
